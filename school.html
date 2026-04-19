@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Coding - Academy | Gamified</title>
+    <meta name="description" content="Plataforma Educativa para enseñar Vibe Coding de manera gamificada.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="school.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-star" id="cursorDot">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 0C12 6.62742 17.3726 12 24 12C17.3726 12 12 17.3726 12 24C12 17.3726 6.62742 12 0 12C6.62742 12 12 6.62742 12 0Z" fill="var(--primary-color)"/>
+        </svg>
+    </div>
+
+    <!-- Background particles -->
+    <canvas id="bgCanvas"></canvas>
+
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar slide-right">
+            <div class="logo glitch" data-text="VIBE.ACADEMY">VIBE.ACADEMY</div>
+            <nav class="side-nav">
+                <a href="#" class="active"><span class="icon">🎮</span> Panel Principal</a>
+                <a href="#"><span class="icon">🗺️</span> Mapa de Misiones</a>
+                <a href="#"><span class="icon">🏆</span> Leaderboard</a>
+                <a href="#"><span class="icon">🎒</span> Inventario <span class="nav-badge">3</span></a>
+                <a href="#"><span class="icon">⚙️</span> Ajustes</a>
+            </nav>
+            <div class="user-card-min">
+                <div class="avatar">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix&backgroundColor=083BFF" alt="Avatar">
+                </div>
+                <div class="user-info">
+                    <div class="user-name">Viber_01</div>
+                    <div class="user-title">Novato del Prompt</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-area slide-down">
+            <!-- Top Dashboard Header -->
+            <header class="game-header">
+                <div class="stats-container">
+                    <div class="stat-box xp-box">
+                        <span class="stat-label">NIVEL 3</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 65%;"></div>
+                        </div>
+                        <span class="stat-value">650 / 1000 XP</span>
+                    </div>
+                    <div class="stat-box float-hover">
+                        <span class="stat-icon">🔥</span>
+                        <span class="stat-value">Racha: 5 días</span>
+                    </div>
+                    <div class="stat-box float-hover">
+                        <span class="stat-icon">💎</span>
+                        <span class="stat-value">120 VibeCoins</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-scroll">
+                
+                <!-- Current Quest Alert -->
+                <section class="current-quest fade-up">
+                    <div class="quest-header">Misión Actual Activa</div>
+                    <div class="quest-body">
+                        <div class="quest-info">
+                            <h2 class="quest-title">"El Despertar del Frontend"</h2>
+                            <p class="quest-desc">Comienza tu viaje en Vibe Coding. Objetivo: Generar tu primer componente web interactivo usando sólo lenguaje natural estructurado y herramientas IA.</p>
+                            <div class="quest-rewards">
+                                <span class="reward">+200 XP</span>
+                                <span class="reward">+50 💎</span>
+                                <span class="reward">🏅 Insignia "Habla con Máquinas"</span>
+                            </div>
+                        </div>
+                        <button class="primary-btn magnet-btn">JUGAR AHORA &rarr;</button>
+                    </div>
+                </section>
+
+                <!-- Skill Tree / Path -->
+                <section class="path-section fade-up delay-1">
+                    <div class="section-top">
+                        <h3 class="section-label"><span class="square"></span> TU RUTA DE APRENDIZAJE</h3>
+                        <span class="completion-rate">25% Completado</span>
+                    </div>
+                    
+                    <div class="level-path">
+                        
+                        <!-- Level 1 -->
+                        <div class="level-node completed">
+                            <div class="node-icon">⭐</div>
+                            <div class="node-content">
+                                <h4>Nivel 1: Anatomía de un Prompt Funcional</h4>
+                                <p>Aprendiste a estructurar requerimientos sin escribir código.</p>
+                            </div>
+                            <div class="node-status">COMPLETADO</div>
+                        </div>
+
+                        <div class="path-line active-line"></div>
+
+                        <!-- Level 2 -->
+                        <div class="level-node completed">
+                            <div class="node-icon">⭐</div>
+                            <div class="node-content">
+                                <h4>Nivel 2: PRD en una Página</h4>
+                                <p>Especificaste tu primer producto de manera clara para la IA.</p>
+                            </div>
+                            <div class="node-status">COMPLETADO</div>
+                        </div>
+
+                        <div class="path-line active-line"></div>
+
+                        <!-- Level 3 -->
+                        <div class="level-node current">
+                            <div class="node-icon pulse">🎯</div>
+                            <div class="node-content">
+                                <h4>Nivel 3: Tu Primer Componente</h4>
+                                <p>Generando código de UI mediante prompting iterativo.</p>
+                                <div class="mini-progress"><div style="width: 25%"></div></div>
+                            </div>
+                            <div class="node-status in-progress">1/4 RETOS</div>
+                        </div>
+
+                        <div class="path-line"></div>
+
+                        <!-- Level 4 -->
+                        <div class="level-node locked">
+                            <div class="node-icon">🔒</div>
+                            <div class="node-content">
+                                <h4>Nivel 4: Arquitectura MVP Autónoma</h4>
+                                <p>Desbloquea al completar el Nivel 3. Entiende bases de datos y despliegue.</p>
+                            </div>
+                            <div class="node-status locked-txt">BLOQUEADO</div>
+                        </div>
+                        
+                    </div>
+                </section>
+
+                <!-- Leaderboard Widget Quick View -->
+                <section class="leaderboard-preview fade-up delay-2">
+                    <div class="widget-header">
+                        <h3 class="section-label" style="margin-bottom:0;"><span class="square"></span> TOP VIBERS</h3>
+                        <a href="#" class="view-all">Clasificación Completa &rarr;</a>
+                    </div>
+                    <div class="leaderboard-list">
+                        <div class="lb-item">
+                            <div class="lb-rank">1</div>
+                            <div class="lb-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alex&backgroundColor=000" alt=""></div>
+                            <div class="lb-name">Alex.Dev</div>
+                            <div class="lb-score">4,500 XP</div>
+                        </div>
+                        <div class="lb-item highlight">
+                            <div class="lb-rank">2</div>
+                            <div class="lb-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix&backgroundColor=083BFF" alt=""></div>
+                            <div class="lb-name">Viber_01 <span class="badge-you">TÚ</span></div>
+                            <div class="lb-score">3,250 XP</div>
+                        </div>
+                        <div class="lb-item">
+                            <div class="lb-rank">3</div>
+                            <div class="lb-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah&backgroundColor=eee" alt=""></div>
+                            <div class="lb-name">Sarah_Prompt</div>
+                            <div class="lb-score">2,900 XP</div>
+                        </div>
+                        <div class="lb-item">
+                            <div class="lb-rank">4</div>
+                            <div class="lb-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Max&backgroundColor=ff0055" alt=""></div>
+                            <div class="lb-name">Maximalist</div>
+                            <div class="lb-score">2,100 XP</div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <script>
+        /* =============================================
+           1. CUSTOM CURSOR
+        ============================================= */
+        const dot = document.getElementById('cursorDot');
+        document.addEventListener('mousemove', (e) => {
+            dot.style.left = e.clientX + 'px';
+            dot.style.top  = e.clientY + 'px';
+        });
+        document.querySelectorAll('a, button, .level-node').forEach(el => {
+            el.addEventListener('mouseenter', () => dot.classList.add('cursor-hover'));
+            el.addEventListener('mouseleave', () => dot.classList.remove('cursor-hover'));
+        });
+
+        /* =============================================
+           2. BACKGROUND CANVASES (Particles Gamified)
+        ============================================= */
+        const canvas = document.getElementById('bgCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        
+        function resizeCanvas() {
+            canvas.width  = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        function createParticle() {
+            return {
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                size: Math.random() * 3 + 1,
+                speedY: (Math.random() - 0.5) * 0.8,
+                speedX: (Math.random() - 0.5) * 0.8,
+                opacity: Math.random() * 0.5 + 0.1
+            };
+        }
+
+        for (let i = 0; i < 60; i++) particles.push(createParticle());
+
+        function drawParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                ctx.beginPath();
+                ctx.rect(p.x, p.y, p.size, p.size); // square particles for gamery loop
+                ctx.fillStyle = `rgba(8, 59, 255, ${p.opacity})`;
+                ctx.fill();
+                p.x += p.speedX;
+                p.y += p.speedY;
+                if (p.x < 0 || p.x > canvas.width) p.speedX *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.speedY *= -1;
+            });
+            requestAnimationFrame(drawParticles);
+        }
+        drawParticles();
+
+        /* =============================================
+           3. MAGNETIC BUTTONS
+        ============================================= */
+        document.querySelectorAll('.magnet-btn').forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width  / 2;
+                const y = e.clientY - rect.top  - rect.height / 2;
+                btn.style.transform = `translate(${x * 0.25}px, ${y * 0.35}px)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = '';
+                btn.style.transition = 'transform 0.5s cubic-bezier(0.23,1,0.32,1)';
+                setTimeout(() => btn.style.transition = '', 500);
+            });
+        });
+
+        /* =============================================
+           4. SCROLL / LOAD ANIMATIONS
+        ============================================= */
+        window.addEventListener('load', () => {
+            document.querySelectorAll('.fade-up').forEach((el, index) => {
+                setTimeout(() => { el.classList.add('visible'); }, index * 150);
+            });
+        });
+    </script>
+</body>
+
+</html>

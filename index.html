@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Coding - Capacitación 2026</title>
+    <meta name="description" content="Bootcamp de desarrollo de aplicaciones con IA para quienes no escriben código.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-star" id="cursorDot">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 0C12 6.62742 17.3726 12 24 12C17.3726 12 12 17.3726 12 24C12 17.3726 6.62742 12 0 12C6.62742 12 12 6.62742 12 0Z" fill="var(--primary-color)"/>
+        </svg>
+    </div>
+    <!-- Hero Particles Canvas -->
+    <canvas id="heroCanvas"></canvas>
+
+    <!-- Top Bar Marquee -->
+    <div class="topbar">
+        <div class="marquee">
+            <span>CUPOS LIMITADOS &nbsp;&nbsp;&bull;&nbsp;&nbsp; VIBE CODING &nbsp;&nbsp;&bull;&nbsp;&nbsp; CAPACITACIÓN
+                2026 &nbsp;&nbsp;&bull;&nbsp;&nbsp; </span>
+            <span>CUPOS LIMITADOS &nbsp;&nbsp;&bull;&nbsp;&nbsp; VIBE CODING &nbsp;&nbsp;&bull;&nbsp;&nbsp; CAPACITACIÓN
+                2026 &nbsp;&nbsp;&bull;&nbsp;&nbsp; </span>
+            <span>CUPOS LIMITADOS &nbsp;&nbsp;&bull;&nbsp;&nbsp; VIBE CODING &nbsp;&nbsp;&bull;&nbsp;&nbsp; CAPACITACIÓN
+                2026 &nbsp;&nbsp;&bull;&nbsp;&nbsp; </span>
+            <span>CUPOS LIMITADOS &nbsp;&nbsp;&bull;&nbsp;&nbsp; VIBE CODING &nbsp;&nbsp;&bull;&nbsp;&nbsp; CAPACITACIÓN
+                2026 &nbsp;&nbsp;&bull;&nbsp;&nbsp; </span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo glitch" data-text="VIBE CODING">VIBE CODING</div>
+            <div class="nav-links">
+                <a href="school.html" style="color: var(--primary-color); font-weight: 800;">Vibe School 🎯</a>
+                <a href="#programa">Programa</a>
+                <a href="#impacto">El Impacto</a>
+            </div>
+            <a href="#inscripcion" class="nav-cta">RESERVAR</a>
+        </div>
+    </nav>
+
+    <main style="position:relative; z-index:1;">
+        <!-- Hero Section -->
+        <section class="container hero">
+            <div class="badge">
+                <span class="dot"></span> CAPACITACIÓN &middot; 2026
+            </div>
+
+            <div class="hero-bg-text">V</div>
+            <h1 class="hero-title">
+                <span class="line-vibe">VIBE<svg class="sparkle" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 0C12 6.62742 17.3726 12 24 12C17.3726 12 12 17.3726 12 24C12 17.3726 6.62742 12 0 12C6.62742 12 12 6.62742 12 0Z"
+                            fill="var(--primary-color)" />
+                    </svg></span>
+                <span class="line-coding">CODING</span>
+            </h1>
+            <div class="hero-description">
+                <p>Programación para no programadores. De la idea al producto, sin intermediarios.</p>
+                <div class="hero-actions">
+                    <a href="school.html" class="primary-btn" style="background-color: var(--primary-color); box-shadow: 0 10px 25px rgba(8,59,255,0.3);">🎯 ENTRAR A LA SCHOOL GAMIFICADA &rarr;</a>
+                    <a href="#inscripcion" class="primary-btn" style="background-color: var(--text-color);">INSCRIBIRME AHORA &rarr;</a>
+                    <a href="#programa" class="secondary-btn">Ver Temario</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits-sec">
+            <div class="container benefits-grid">
+                <div class="benefit-card fade-up delay-1">
+                    <div class="benefit-icon">01</div>
+                    <h3 class="benefit-title">Aprende Haciendo</h3>
+                    <p>No es teoría. Sales del bootcamp con tu propio producto corriendo en la web.</p>
+                </div>
+                <div class="benefit-card fade-up delay-2">
+                    <div class="benefit-icon">02</div>
+                    <h3 class="benefit-title">Conecta la IA</h3>
+                    <p>Entiende verdaderamente cómo hablarle a las máquinas para estructurar software.</p>
+                </div>
+                <div class="benefit-card fade-up delay-3">
+                    <div class="benefit-icon">03</div>
+                    <h3 class="benefit-title">Lanza Rápido</h3>
+                    <p>Pasar de prototipo a dominio público y métricas sin depender de un ingeniero backend.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Info: Target & Curriculum -->
+        <section class="container grid-info" id="programa">
+            <div class="column left-col fade-up">
+                <h3 class="section-label"><span class="square"></span> PARA QUIÉN ES</h3>
+                <h2 class="target-audience">
+                    <span class="black-text">FUNDADORES,<br>DISEÑADORES,<br></span>
+                    <span class="gray-text">PRODUCT MANAGERS,<br>CUALQUIERA CON UNA<br>IDEA.</span>
+                </h2>
+
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <span class="detail-label">MODALIDAD</span>
+                        <span class="detail-value">ONLINE &bull; PRESENCIAL</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">FORMATO</span>
+                        <span class="detail-value">1 SESIÓN COMPLETA</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">SOPORTE</span>
+                        <span class="detail-value">SESIÓN 1:1 POST-CURSO</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column right-col fade-up delay-1">
+                <h3 class="section-label"><span class="square"></span> LO QUE APRENDERÁS</h3>
+                <div class="modules-accordion">
+                    <!-- Module 1 -->
+                    <div class="module-item expanded">
+                        <div class="module-header">
+                            <span class="module-num">01</span>
+                            <span class="module-title">Prompting estructurado para construir software</span>
+                            <span class="toggle-icon">-</span>
+                        </div>
+                        <div class="module-content">
+                            <p><strong>Duración:</strong> 75 min | <strong>Objetivo:</strong> Que dejes de "chatear" con
+                                la IA y empieces a especificar software con prompts reproducibles.</p>
+                            <ul>
+                                <li>Diferencia entre prompt conversacional y de producto.</li>
+                                <li>Anatomía de un prompt de construcción: rol, stack, requerimientos funcionales,
+                                    criterios de aceptación, edge cases.</li>
+                                <li>Patrones reutilizables (PRD corto, spec de componente/feature).</li>
+                                <li>Manejo de contexto: cómo alimentar archivos e imágenes sin saturar al modelo.</li>
+                            </ul>
+                            <div class="activity-box">
+                                <strong>Práctica:</strong> "PRD en una página" + primer prompt.<br>
+                                <strong>Entregable:</strong> Plantilla de prompts personalizada.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Module 2 -->
+                    <div class="module-item">
+                        <div class="module-header">
+                            <span class="module-num">02</span>
+                            <span class="module-title">Arquitectura mínima viable con herramientas IA</span>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="module-content" style="display: none;">
+                            <p><strong>Duración:</strong> 90 min | <strong>Objetivo:</strong> Decidir el stack más
+                                simple que aguante un MVP real sin sobre-ingeniería.</p>
+                            <ul>
+                                <li>Mapa de herramientas 2026: Lovable, Bolt, v0, Cursor, Supabase, Firebase.</li>
+                                <li>Criterio de elección según tipo de producto (SaaS, marketplace, app con IA).</li>
+                                <li>La regla de oro: "una sola fuente de verdad".</li>
+                                <li>Qué NO construir tú mismo (auth, pagos, emails transaccionales).</li>
+                            </ul>
+                            <div class="activity-box">
+                                <strong>Práctica:</strong> Diagrama MVP justificado paso a paso.<br>
+                                <strong>Entregable:</strong> Diagrama de arquitectura firmado + checklist de servicios.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Module 3 -->
+                    <div class="module-item">
+                        <div class="module-header">
+                            <span class="module-num">03</span>
+                            <span class="module-title">De prototipo a producto real en días</span>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="module-content" style="display: none;">
+                            <p><strong>Duración:</strong> 120 min | <strong>Objetivo:</strong> Pasar del diagrama a una
+                                app funcional conectada a datos reales.</p>
+                            <ul>
+                                <li>Flujo de construcción iterativo: pantalla por pantalla.</li>
+                                <li>Conectar frontend con BD (Supabase como caso base): RLS, queries.</li>
+                                <li>Autenticación real en 15 minutos.</li>
+                                <li>Cómo depurar con IA cuando algo se rompe y saber leer errores.</li>
+                            </ul>
+                            <div class="activity-box">
+                                <strong>Práctica:</strong> Build en vivo. Cada alumno avanza su propio MVP, resolvemos
+                                bloqueos.<br>
+                                <strong>Entregable:</strong> App corriendo con al menos 1 flujo completo (login + CRUD).
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Module 4 -->
+                    <div class="module-item">
+                        <div class="module-header">
+                            <span class="module-num">04</span>
+                            <span class="module-title">Deploy, dominio y métricas sin backend propio</span>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="module-content" style="display: none;">
+                            <p><strong>Duración:</strong> 60 min | <strong>Objetivo:</strong> Tener el producto en
+                                internet, en un dominio propio, midiendo uso — hoy.</p>
+                            <ul>
+                                <li>Deploy en Vercel/Netlify del commit a producción en 2 minutos.</li>
+                                <li>Dominio propio: DNS, SSL y errores típicos.</li>
+                                <li>Analytics mínimos: PostHog o Plausible para eventos.</li>
+                                <li>Variables de entorno y qué nunca debe vivir en el código.</li>
+                            </ul>
+                            <div class="activity-box">
+                                <strong>Práctica:</strong> Deploy en vivo de tu proyecto.<br>
+                                <strong>Entregable:</strong> Link funcional público + dashboard de analytics
+                                configurado.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cierre -->
+                    <div class="module-item closure">
+                        <div class="module-header">
+                            <span class="module-num" style="color:var(--primary-color)">+</span>
+                            <span class="module-title">CIERRE — Sesión 1:1</span>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="module-content" style="display: none;">
+                            <p>Revisaremos tu producto 7 días después del bootcamp. Te ayudaré a desbloquear el primer
+                                problema real de tus usuarios y definiremos el siguiente mes de desarrollo de tu idea.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section class="impact-sec" id="impacto">
+            <div class="container">
+                <div class="impact-header text-center fade-up">
+                    <h3 class="section-label" style="justify-content: center;"><span class="square"></span> TU NUEVO SÚPER PODER</h3>
+                    <h2 class="impact-title">LO QUE SERÁS CAPAZ DE HACER MAÑANA.</h2>
+                    <p class="impact-subtitle">No más excusas. Toma el control absoluto de tu producto sin depender de un equipo de ingeniería.</p>
+                </div>
+                
+                <div class="impact-grid">
+                    <div class="impact-card fade-up delay-1">
+                        <div class="impact-number">10x</div>
+                        <h4 class="impact-card-title">Velocidad de Iteración</h4>
+                        <p>Pasa de meses de desarrollo a días. Prueba, ajusta y lanza nuevas ideas antes de que tu competencia termine su primera reunión.</p>
+                    </div>
+                    <div class="impact-card fade-up delay-2">
+                        <div class="impact-number">$0</div>
+                        <h4 class="impact-card-title">Costos Iniciales</h4>
+                        <p>Construye, despliega y escala sin pagar miles de dólares a agencias o freelancers por prototipos que nadie usa.</p>
+                    </div>
+                    <div class="impact-card fade-up delay-3">
+                        <div class="impact-number">100%</div>
+                        <h4 class="impact-card-title">Autonomía Total</h4>
+                        <p>Desde la base de datos hasta el píxel final. Conviértete en el dueño absoluto de tu tecnología y tu visión comercial.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing & CTA Section -->
+        <section class="pricing-sec" id="inscripcion">
+            <div class="container pricing-wrapper">
+                <div class="pricing-info fade-up">
+                    <h2 class="pricing-title">ESTÁS A UN PROMPT DE LANZAR TU IDEA.</h2>
+                    <p class="pricing-desc">Asegura tu lugar hoy mismo. Los cupos son extremadamente limitados para
+                        asegurar la atención personalizada e iteración sobre los proyectos de nivel uno a uno.</p>
+                </div>
+                <div class="pricing-card zoom-in delay-1">
+                    <div class="price-header">Pase Completo</div>
+                    <div class="price-amount">$20 <span class="price-currency">USD</span></div>
+                    <ul class="price-features">
+                        <li><span>&checkmark;</span> Acceso a todos los módulos (5.5 hrs aprox)</li>
+                        <li><span>&checkmark;</span> Plantillas y Repositorios Clave</li>
+                        <li><span>&checkmark;</span> Certificado de participación</li>
+                        <li><span style="color:var(--primary-color)">&bigstar;</span> <strong>INCLUYE:</strong> Sesión
+                            1:1 post-curso</li>
+                    </ul>
+                    <button class="cta-button">RESERVA TU LUGAR &nbsp; <span
+                            style="font-family: Arial;">&rarr;</span></button>
+                    <p class="price-footer">Garantía de satisfacción: sales con tu MVP corriendo o te devolvemos tu
+                        dinero.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer container">
+            <div class="footer-left">
+                <h4
+                    style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--text-color); margin-bottom: 0.5rem;">
+                    VIBE CODING</h4>
+                <p>Capacitación 2026. Todos los derechos reservados.</p>
+            </div>
+            <div class="footer-right">
+                <div class="social-links">
+                    <a href="#">INSTAGRAM</a>
+                    <a href="#">LINKEDIN</a>
+                    <a href="#">CONTACTO</a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        /* =============================================
+           1. CUSTOM CURSOR
+        ============================================= */
+        const dot = document.getElementById('cursorDot');
+
+        document.addEventListener('mousemove', (e) => {
+            dot.style.left = e.clientX + 'px';
+            dot.style.top  = e.clientY + 'px';
+        });
+
+        document.querySelectorAll('a, button, .module-header, .faq-question').forEach(el => {
+            el.addEventListener('mouseenter', () => { dot.classList.add('cursor-hover'); });
+            el.addEventListener('mouseleave', () => { dot.classList.remove('cursor-hover'); });
+        });
+
+        /* =============================================
+           2. HERO PARTICLE CANVAS
+        ============================================= */
+        const canvas = document.getElementById('heroCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width  = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        function createParticle() {
+            return {
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                size: Math.random() * 2 + 0.5,
+                speedX: (Math.random() - 0.5) * 0.4,
+                speedY: (Math.random() - 0.5) * 0.4,
+                opacity: Math.random() * 0.5 + 0.1
+            };
+        }
+
+        for (let i = 0; i < 90; i++) particles.push(createParticle());
+
+        function drawParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(8, 59, 255, ${p.opacity})`;
+                ctx.fill();
+                p.x += p.speedX;
+                p.y += p.speedY;
+                if (p.x < 0 || p.x > canvas.width)  p.speedX *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.speedY *= -1;
+            });
+
+            // Connect nearby particles
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const dist = Math.sqrt(dx*dx + dy*dy);
+                    if (dist < 120) {
+                        ctx.beginPath();
+                        ctx.strokeStyle = `rgba(8, 59, 255, ${0.12 * (1 - dist/120)})`;
+                        ctx.lineWidth = 0.6;
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            requestAnimationFrame(drawParticles);
+        }
+        drawParticles();
+
+        /* =============================================
+           3. SCROLL-REVEAL OBSERVER
+        ============================================= */
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.fade-up, .zoom-in').forEach(el => observer.observe(el));
+
+        /* =============================================
+           4. ANIMATED NUMBER COUNTERS
+        ============================================= */
+        const counterObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.impact-number').forEach(el => counterObserver.observe(el));
+
+        function animateCounter(el) {
+            const raw = el.textContent.trim();
+            const prefix = raw.match(/^[^0-9]*/)[0];
+            const suffix = raw.match(/[^0-9]*$/)[0];
+            const target = parseInt(raw.replace(/[^0-9]/g, ''), 10);
+            if (isNaN(target)) return;
+            let start = 0;
+            const duration = 1800;
+            const startTime = performance.now();
+            function update(ts) {
+                const elapsed = ts - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const eased  = 1 - Math.pow(1 - progress, 4);
+                start = Math.floor(eased * target);
+                el.textContent = prefix + start + suffix;
+                if (progress < 1) requestAnimationFrame(update);
+            }
+            requestAnimationFrame(update);
+        }
+
+        /* =============================================
+           5. MAGNETIC BUTTONS
+        ============================================= */
+        document.querySelectorAll('.primary-btn, .cta-button, .nav-cta').forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width  / 2;
+                const y = e.clientY - rect.top  - rect.height / 2;
+                btn.style.transform = `translate(${x * 0.25}px, ${y * 0.35}px)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = '';
+                btn.style.transition = 'transform 0.5s cubic-bezier(0.23,1,0.32,1)';
+                setTimeout(() => btn.style.transition = '', 500);
+            });
+        });
+
+        /* =============================================
+           6. ACCORDION MODULES
+        ============================================= */
+        const moduleItems = document.querySelectorAll('.module-item');
+        moduleItems.forEach(item => {
+            const header = item.querySelector('.module-header');
+            header.addEventListener('click', () => {
+                const content = item.querySelector('.module-content');
+                const icon    = item.querySelector('.toggle-icon');
+                const isExpanded = item.classList.contains('expanded');
+
+                moduleItems.forEach(other => {
+                    other.classList.remove('expanded');
+                    other.querySelector('.module-content').style.display = 'none';
+                    other.querySelector('.toggle-icon').textContent = '+';
+                });
+
+                if (!isExpanded) {
+                    item.classList.add('expanded');
+                    content.style.display = 'block';
+                    icon.textContent = '-';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
